@@ -14,5 +14,5 @@ document.querySelectorAll('nav a').forEach(anchor => {
 // Validación simple del formulario de contacto
 document.querySelector('form').addEventListener('submit', function(e) {
     e.preventDefault();
-    alert('Mensaje enviado! (Esta es una simulación)');
+    alert('puto');
 });
